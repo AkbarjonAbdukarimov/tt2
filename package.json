@@ -1,0 +1,22 @@
+{
+  "name": "buyer-cabinet",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Кабинет покупателя: статус заявки, подобранные товары и счёт",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c blue,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm run start -w server",
+    "test": "npm test -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

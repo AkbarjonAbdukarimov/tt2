@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Кабинет покупателя: статус заявки, подобранные товары и счёт" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Заявка № 853933 — кабинет покупателя</title>
+    <script>
+      // Применяем тему до отрисовки, чтобы не было вспышки светлой темы.
+      (function () {
+        try {
+          var s = JSON.parse(localStorage.getItem('theme-prefs') || '{}');
+          var mode = s.mode || 'system';
+          var dark = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+          document.documentElement.dataset.accent = s.accent || 'blue';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
